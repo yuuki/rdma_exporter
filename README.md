@@ -29,7 +29,7 @@
 
 ## Requirements
 
-- Go 1.27.4 or newer.
+- Go 1.27.5 or newer.
 - Linux with read access to `/sys/class/infiniband` (for production use).
 
 ## Build
