@@ -26,7 +26,7 @@ jobs:
       # No build cache in a publishing job: a cache written by another
       # workflow run could poison the released binaries.
       - name: Set up Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
           cache: false
