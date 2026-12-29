@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/rdma_exporter/complexity",
   "ref": "refs/heads/main",
-  "commit": "b9d5e82c9976309b016986748eb13d715a9ede24",
+  "commit": "96ee2aa888e143437f4a9f319feece04777b0f88",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-12-28T13:42:08.876863341Z",
+  "timestamp": "2026-12-29T02:20:01.244757745Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
